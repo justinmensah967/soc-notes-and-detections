@@ -1,0 +1,18 @@
+
+Suspicious login activity detected from foreign IP.
+
+## Tools Used
+- Splunk (search logic)
+- IP reputation analysis ( Virus Total)
+
+## Investigation Steps
+- Identified source IP
+- Correlated timestamps
+- Checked user behavior patterns
+
+## Findings
+Activity was consistent with credential stuffing.
+
+## What I Learned
+- How false positives occur
+- Importance of context in alerts
